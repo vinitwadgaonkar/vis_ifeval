@@ -5,10 +5,6 @@
   "this_week": 0,
   "daily_visits": [
     {
-      "date": "2026-11-08",
-      "visits": 0
-    },
-    {
       "date": "2026-11-09",
       "visits": 0
     },
@@ -123,8 +119,12 @@
     {
       "date": "2026-12-07",
       "visits": 0
+    },
+    {
+      "date": "2026-12-08",
+      "visits": 0
     }
   ],
   "recent_visitors": [],
-  "last_updated": "2026-12-07T14:54:16.370428"
+  "last_updated": "2026-12-08T04:07:07.117503"
 }
